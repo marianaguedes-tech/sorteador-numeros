@@ -5,6 +5,6 @@ O JavaScript foi utilizado para ativar as funcionalidades do HTML e manipular o 
 
 Arquivo HTML e CSS disponibilizado pela ALURA
 
-#Autores
+## Autores
 
 [<img loading="lazy" src="https://avatars.githubusercontent.com/u/362853346?s=400&u=c540f4c89c9d95ed8b666a1afa8275b860a66971&v=4" width=115><br><sub>Mariana Guedes</sub>](https://github.com/marianaguedes-tech)
