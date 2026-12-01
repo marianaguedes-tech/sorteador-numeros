@@ -1,10 +1,43 @@
-<h1 align="center"> Sorteador de números </h1>
 
+# 🎲 Sorteador de Números
 
-O JavaScript foi utilizado para ativar as funcionalidades do HTML e manipular o CSS, tornando a página interativa. Por meio de funções, estruturas de repetição (`for` e `while`) e da função `Math.random()`, foi desenvolvido um sistema de sorteio de números aleatórios sem repetição. Também foram implementadas funções para exibir os resultados na tela e controlar o botão de reiniciar.
+Aplicação web desenvolvida para realizar sorteios de números aleatórios, permitindo que o usuário escolha a quantidade de números desejada e defina o intervalo do sorteio.
 
-Arquivo HTML e CSS disponibilizado pela ALURA
+O projeto foi desenvolvido com foco na prática de lógica de programação e na aplicação de conceitos fundamentais do JavaScript.
 
-## Autores
+## 🚀 Funcionalidades
 
-[<img loading="lazy" src="https://avatars.githubusercontent.com/u/362853346?s=400&u=c540f4c89c9d95ed8b666a1afa8275b860a66971&v=4" width=115><br><sub>Mariana Guedes</sub>](https://github.com/marianaguedes-tech)
+- Definição da quantidade de números a serem sorteados.
+- Escolha do intervalo numérico.
+- Geração de números aleatórios.
+- Sorteio sem repetição de números.
+- Exibição dinâmica dos resultados.
+- Botão para reiniciar o sorteio.
+
+## 🛠️ Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+
+Os arquivos HTML5 e CSS3 foram disponibilizados pela ALURA
+
+## 💻 Conceitos aplicados
+
+Durante o desenvolvimento, foram utilizados conceitos fundamentais de JavaScript, como:
+
+- Declaração de variáveis.
+- Funções.
+- Arrays.
+- Estruturas condicionais (`if/else`).
+- Estruturas de repetição (`for` e `while`).
+- Métodos de array (`includes` e `push`).
+- Geração de números aleatórios com `Math.random()` e `Math.floor()`.
+- Manipulação do DOM.
+- Manipulação de classes CSS.
+
+## 📚 Objetivo do projeto
+
+Este projeto faz parte da minha jornada de aprendizado em programação, com o objetivo de desenvolver habilidades em lógica de programação, JavaScript e desenvolvimento web.
+
+A aplicação também permitiu praticar a integração entre HTML, CSS e JavaScript, tornando uma página estática em uma aplicação interativa.
