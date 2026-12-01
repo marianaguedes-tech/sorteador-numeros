@@ -16,8 +16,6 @@ O projeto foi desenvolvido com foco na prática de lógica de programação e na
 
 ## 🛠️ Tecnologias utilizadas
 
-- HTML5
-- CSS3
 - JavaScript
 
 Os arquivos HTML5 e CSS3 foram disponibilizados pela ALURA
@@ -41,3 +39,7 @@ Durante o desenvolvimento, foram utilizados conceitos fundamentais de JavaScript
 Este projeto faz parte da minha jornada de aprendizado em programação, com o objetivo de desenvolver habilidades em lógica de programação, JavaScript e desenvolvimento web.
 
 A aplicação também permitiu praticar a integração entre HTML, CSS e JavaScript, tornando uma página estática em uma aplicação interativa.
+
+---
+
+Desenvolvido como parte dos estudos em programação e desenvolvimento web.
